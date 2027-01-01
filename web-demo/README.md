@@ -2,13 +2,13 @@
 
 A browser-only demonstration of importing, grouping, comparing and reviewing photos. It is separate from the Electron/Python desktop app.
 
-Open the sample shoot or import up to 100 JPEG/PNG/WebP photos (20 MB per file). Images are downscaled and held in the tab's memory. No photo uploads, account, server processing or persistent storage is used. Reload/close clears the shoot. A selection report exports filenames, decisions and hints; it does not export photo files.
+Open the [hosted browser demo](https://tharindu-akalanka.github.io/SnapSort/) to explore the sample shoot or import up to 100 JPEG/PNG/WebP photos (20 MB per file). Images are downscaled and held in the tab's memory. No photo uploads, account, server processing or persistent storage is used. Reload/close clears the shoot. A selection report exports filenames, decisions and hints; it does not export photo files.
 
 Browser hints use Laplacian variance, clipped-pixel fractions and a 64-bit perceptual difference hash. They are uncalibrated preview heuristics. They do not reproduce desktop ranking, analyse faces/eyes, process RAW or connect Lightroom. Perceptual groups can be wrong; the photographer makes the final decision. Sample variants are simulated; see [asset sources](ASSETS.md).
 
 ## Run
 
-From the repository root:
+From the repository root, with Node.js 22+ and Python 3 installed (no npm dependencies need to be installed):
 
 ```powershell
 npm --prefix web-demo test
