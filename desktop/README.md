@@ -1,6 +1,6 @@
 # SnapSort desktop
 
-[← Project home](../README.md) · [⬇ Windows download](https://github.com/Tharindu-akalanka/LensFlow/releases/tag/v0.3.0-rc.3) · [User guide](../docs/USER_GUIDE.md) · [Documentation hub](../docs/README.md)
+[← Project home](../README.md) · [⬇ Windows download](https://github.com/Tharindu-akalanka/SnapSort/releases/tag/v0.3.0-rc.3) · [User guide](../docs/USER_GUIDE.md) · [Documentation hub](../docs/README.md)
 
 Current comprehensive reference: [maintainer handbook](../docs/MAINTAINER_HANDBOOK.md) and [agent handover](../docs/AGENT_HANDOVER.md).
 

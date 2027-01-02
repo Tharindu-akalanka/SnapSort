@@ -2,7 +2,7 @@
 
 A local-first desktop app for reviewing a photoshoot and building a shortlist. Similar-shot groups and image-quality hints help with the repetitive comparison work; the photographer makes the final Keep/Reject decisions.
 
-[Try the browser demo](https://tharindu-akalanka.github.io/LensFlow/) · [Windows download](https://github.com/Tharindu-akalanka/LensFlow/releases/tag/v0.3.0-rc.3) · [User guide](docs/USER_GUIDE.md) · [Case study](docs/CASE_STUDY.md)
+[Try the browser demo](https://tharindu-akalanka.github.io/SnapSort/) · [Windows download](https://github.com/Tharindu-akalanka/SnapSort/releases/tag/v0.3.0-rc.3) · [User guide](docs/USER_GUIDE.md) · [Case study](docs/CASE_STUDY.md)
 
 Created by **Tharindu Akalanka** as a university portfolio project.
 
@@ -33,7 +33,7 @@ The workflow is **Import → Cull → Review → Export**. Analysis is assistanc
 | [`web-demo/`](web-demo) | Standalone browser demo, sample asset credits and tests |
 | [`docs/`](docs) | User guide, architecture, validation records and project history |
 
-The repository URL retains the earlier LensFlow name. Obsolete studio-management scaffolds were removed from the current tree; their original history remains available. See [project history](docs/HISTORY.md).
+Some branding assets and their original generation prompts retain the earlier LensFlow working name. Obsolete studio-management scaffolds were removed from the current tree; their original history remains available. See [project history](docs/HISTORY.md).
 
 ## Run the desktop app from source
 
@@ -51,12 +51,12 @@ npm --prefix desktop run build:ui
 npm --prefix desktop start
 ```
 
-See the [maintainer handbook](docs/MAINTAINER_HANDBOOK.md) for optional aesthetic-model setup, data locations, configuration and packaging. The browser demo needs no Python or npm dependencies; its [README](web-demo/README.md) has a three-command local preview.
+See the [maintainer handbook](docs/MAINTAINER_HANDBOOK.md) for optional aesthetic-model setup, data locations, configuration and packaging. The browser demo needs Node.js 22 to build/test and Python 3 to serve, but has no npm dependencies to install; its [README](web-demo/README.md) has a three-command local preview.
 
 ## Validation
 
 The most recent desktop changes passed 72 Python regressions, renderer lint/build, 5 transfer protocol tests, 8 Lua SDK-contract tests, a disposable-engine desktop workflow and rebuilt frozen-engine integration. These checks do not establish real Adobe compatibility or universal selection accuracy.
 
-[Desktop CI](https://github.com/Tharindu-akalanka/LensFlow/actions/workflows/snapsort.yml) · [Browser demo CI](https://github.com/Tharindu-akalanka/LensFlow/actions/workflows/browser-demo.yml) · [Latest validation and limits](docs/PROJECT_DELETE_AND_LIGHTROOM_SELECTION.md)
+[Desktop CI](https://github.com/Tharindu-akalanka/SnapSort/actions/workflows/snapsort.yml) · [Browser demo CI](https://github.com/Tharindu-akalanka/SnapSort/actions/workflows/browser-demo.yml) · [Latest validation and limits](docs/PROJECT_DELETE_AND_LIGHTROOM_SELECTION.md)
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to contribute and [SECURITY.md](SECURITY.md) to report a vulnerability. Original photos, local libraries, secrets, model weights and generated binaries are excluded from source commits.

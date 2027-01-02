@@ -1,6 +1,6 @@
 # SnapSort documentation
 
-[Project home](../README.md) · [Browser demo](https://tharindu-akalanka.github.io/LensFlow/) · [Windows release](releases/0.3.0-rc.3.md)
+[Project home](../README.md) · [Browser demo](https://tharindu-akalanka.github.io/SnapSort/) · [Windows release](releases/0.3.0-rc.3.md)
 
 ## Start here
 
